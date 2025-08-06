@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "mongo": "mongod --dbpath ./data/db",
+    "server": "cd back-end && npm start",
+    "client": "cd front-end && npm start",
+    "dev": "concurrently -k -n mongo,server,client -c green,cyan,magenta \"npm:mongo\" \"npm:server\" \"npm:client\""
+  }
+}
